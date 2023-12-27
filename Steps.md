@@ -5,3 +5,4 @@
   "test": "mocha"
 }
 4. npm install chai --save-dev
+5. npm install selenium-webdriver
